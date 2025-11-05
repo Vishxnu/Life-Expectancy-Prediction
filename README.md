@@ -1,89 +1,94 @@
-# 🧠 Life Expectancy Prediction using Multiple Linear Regression
+<h1 align="center">🧬 Life Expectancy Prediction using Multiple Linear Regression 🌍</h1>
 
-## 📊 Project Overview
 
-This project analyzes the **Life Expectancy Dataset (WHO)** to identify the factors that influence life expectancy across different countries. Using **Multiple Linear Regression**, it predicts life expectancy based on various health, economic, and social indicators.
-
-**Dataset:** [Life Expectancy (WHO) – Kaggle](https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who)
-
----
-
-## 🎯 Objectives
-
-* Analyze the correlation between socio-economic and health factors with life expectancy.
-* Handle missing data efficiently for accurate modeling.
-* Build and evaluate a **Multiple Linear Regression model**.
-* Compare model performance with **Ridge** and **Lasso Regression**.
+<p align="center">
+  <b>📊 A Data Science Project by <a href="https://github.com/Vishxnu">Vishnu Raj</a></b>
+</p>
 
 ---
 
-## 🧰 Tools & Libraries Used
+## 🌟 Project Overview
 
-| Category      | Libraries                 |
+Life expectancy is a key indicator of a nation’s overall health and development. This project aims to **predict life expectancy** using **Multiple Linear Regression (MLR)** based on socio-economic and health factors.
+Using the **WHO Life Expectancy Dataset**, we explore correlations, clean the data, visualize relationships, and build regression models for prediction.
+
+
+---
+
+## 🎯 Project Objectives
+
+✅ Identify significant socio-economic and health predictors of life expectancy
+✅ Build and evaluate a **Multiple Linear Regression** model
+✅ Compare performance with **Ridge** and **Lasso Regression**
+✅ Visualize patterns through **EDA** for clear interpretation
+
+---
+
+## ⚙️ Tools & Libraries Used
+
+| Purpose       | Libraries                 |
 | ------------- | ------------------------- |
 | Data Handling | `pandas`, `numpy`         |
 | Visualization | `matplotlib`, `seaborn`   |
-| Modeling      | `sklearn`                 |
+| Modeling      | `scikit-learn`            |
 | Evaluation    | `r2_score`, `RMSE`, `MAE` |
-| Others        | `warnings`, `datetime`    |
+| Development   | Jupyter Notebook          |
 
 ---
 
-## 🔍 Workflow Summary
+## 📁 Dataset Information
 
-### 1. Data Cleaning
+📄 **Dataset:** [Life Expectancy (WHO) – Kaggle](https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who)
+🌍 **Records:** 2,930
+🧩 **Features:** 22 (GDP, BMI, Schooling, Status, etc.)
+🎯 **Target Variable:** Life Expectancy
 
-* Loaded dataset and checked for null values.
-* Replaced missing values using **median imputation**.
-* Removed unnecessary columns.
-
-### 2. Exploratory Data Analysis (EDA)
-
-* Used **heatmaps** and **pairplots** to study feature relationships.
-* Identified strong correlations between health indicators and life expectancy.
-
-### 3. Feature Engineering
-
-* Encoded categorical variables.
-* Split dataset into **train (70%)** and **test (30%)** subsets.
-
-### 4. Model Building
-
-* Built baseline **Multiple Linear Regression model**.
-* Compared results with **Ridge** and **Lasso Regression** for regularization.
-
-### 5. Model Evaluation
-
-| Model             | R² Score | RMSE   | MAE    |
-| ----------------- | -------- | ------ | ------ |
-| Linear Regression | 0.8316   | 3.9104 | 2.8904 |
-| Ridge Regression  | 0.8316   | 3.9104 | 2.8902 |
-| Lasso Regression  | 0.8316   | 3.9104 | 2.8897 |
-
-### 6. Conclusion
-
-* The model explains **~83%** of the variance in life expectancy.
-* Factors like **GDP**, **BMI**, and **Education** have strong positive impacts.
-* Regularization didn’t significantly change performance, indicating model stability.
 
 ---
 
-## 📈 Key Insights
+## 🧹 Data Preprocessing Steps
 
-* Higher **education** and **income levels** are linked to greater life expectancy.
-* **Immunization coverage** and **health expenditure** strongly influence longevity.
-* Lifestyle and economic stability contribute significantly to life expectancy.
-
----
-
-## 🚀 Future Enhancements
-
-* Add **Polynomial Regression** for non-linear effects.
-* Apply **Feature Selection** (RFE) for optimization.
-* Experiment with **Random Forest** or **XGBoost** for better performance.
+✔ Replaced missing values using **median imputation**
+✔ Encoded categorical variables (Status: Developed/Developing)
+✔ Handled outliers using IQR
+✔ Split data into **70% Train** and **30% Test** using `train_test_split`
 
 ---
 
+## 📊 Exploratory Data Analysis (EDA)
+
+Explored patterns between health and economic indicators:
+
+* Correlation heatmaps 📈
+* Pairplots for relationships 👥
+* Schooling,Diphtheria Immunization  as key drivers
+
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWZ0bDUzYm41OTI4dmRhbTh6NHRjeTRmOXk3aWVvZm45YmpqZzJ2bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Q7dgdKSHkhkN1DXTfW/giphy.gif" width="600px" alt="Heatmap Animation">
+</p>
+
+---
+
+## 🧮 Model Development
+
+| Model             | R²     | RMSE   | MAE    |
+| ----------------- | ------ | ------ | ------ |
+| Linear Regression | 0.8316 | 3.9104 | 2.8904 |
+| Ridge Regression  | 0.8316 | 3.9104 | 2.8902 |
+| Lasso Regression  | 0.8316 | 3.9104 | 2.8897 |
+
+
+---
+
+## 🧠 Key Insights
+
+💡 Higher **education levels** and **income** = higher life expectancy.
+💡 **Schooling**, **Health Expenditure**, and **Diphtheria Immunization** strongly correlate.
+💡 Regularization (Ridge/Lasso) provided stable, consistent results.
+
+</p>
+
+---
 
 ## 🧾 Requirements
 
@@ -97,11 +102,28 @@ scikit-learn
 
 ---
 
-## 👨‍💻 Author
+## 🏁 Conclusion
 
-**Vishnu Raj**
-📫 [LinkedIn](https://www.linkedin.com/in/vishxnu) | [GitHub](https://github.com/Vishxnu)
+✅ Achieved **R² ≈ 0.83**, showing strong predictive power
+✅ Proved education, economy, and healthcare as vital for longer lives
+✅ Demonstrated MLR’s simplicity and interpretability in social datasets
+
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjNvdzdka3N1b2duZ2hvbG5yY2pudHVvNnA0Y3h6YzI3NjhjMnczMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/du3J3cXyzhj75IOgvA/giphy.gif" width="250px" alt="Conclusion Animation">
+</p>
 
 ---
 
-⭐ *If you like this project, don’t forget to give it a star on GitHub!*
+## 🙌 Author
+
+**👨‍💻 Vishnu Raj**
+🎓 *Data Science Project*
+💼 [GitHub](https://github.com/Vishxnu) | [LinkedIn](https://linkedin.com/in/vishxnu) | 📧 [vishnuskillx@gmail.com](mailto:vishnuskillx@gmail.com)
+
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDBkcTRsbjRuN2dqbWwzazRncTVhcG1oZ2x6cG9hN3ZyYWZsZ2d2NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Or0zPlivgpncdPFOwN/giphy.gif" width="200px" alt="Thank You GIF">
+</p>
+
+---
+
+⭐ *If you found this project helpful, please give it a star!* ⭐
